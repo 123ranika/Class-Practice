@@ -1,6 +1,11 @@
-enter_name = input("Enter your full name here: ")
-space = enter_name.find(" ")
-first_name = enter_name[:slice]
-last_name = enter_name
-first_name = enter_name.capitalize()
-last_name = enter_name.capitalize()
+name = input("Enter your first and last name: ")
+
+space = name.find(" ")
+
+first_name = name[slice(0, space)]
+last_name = name[slice(space + 1,)]
+
+first_name = first_name.capitalize()
+last_name = last_name.capitalize()
+
+print("Hi", first_name, last_name)
